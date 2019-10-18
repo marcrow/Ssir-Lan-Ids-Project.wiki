@@ -13,7 +13,6 @@
     * :non-potable_water: `:non-potable_water:` when plugging memory leaks
     * :memo: `:memo:` when writing docs
     * :penguin: `:penguin:` when fixing something on Linux
-    * :seedling: `:checkered_flag:` when fixing something on Bramble
     * :bug: `:bug:` when fixing a bug
     * :fire: `:fire:` when removing code or files
     * :white_check_mark: `:white_check_mark:` when adding tests
